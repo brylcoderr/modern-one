@@ -87,11 +87,3 @@ This repository is provided without an explicit license. Add a `LICENSE` file if
 
 ---
 
-If you'd like, I can:
-
-- Replace placeholders (name, bio) with your details
-- Add deployment instructions for a specific host (Vercel, Netlify)
-- Generate a short demo README blurb for social links
-
-Replace this README content as needed to personalize the portfolio.
-
