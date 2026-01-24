@@ -1,7 +1,14 @@
 ---
+import { Image } from "astro:assets";
+import saasDashboard from "../assets/saas-dashboard-cover.png";
+import saasLanding from "../assets/saas-landing-cover.png";
+import aiLanding from "../assets/ai-landing-page-cover.png";
+import photographyBanner from "../assets/photography-banner-cover.png";
+import katachiStudio from "../assets/katachi-studio-cover.png";
+
 interface Project {
   title: string;
-  image: string;
+  image: ImageMetadata;
   link: string;
   preview: string;
   status: string;
@@ -10,35 +17,35 @@ interface Project {
 const projects: Project[] = [
   {
     title: "Saas Dashboard",
-    image: "/saas-dashboard-cover.png",
+    image: saasDashboard,
     link: "https://github.com/brylcoderr/saas-dashboard",
     preview: "https://brylcodes-saas-dashboard.vercel.app/",
     status: "Deployed",
   },
   {
     title: "Saas Landing",
-    image: "/saas-landing-cover.png",
+    image: saasLanding,
     link: "https://github.com/brylcoderr/Saas-landing",
     preview: "https://skiper-landing.vercel.app/",
     status: "Deployed",
   },
   {
     title: "AI Landing Page",
-    image: "/ai-landing-page-cover.png",
+    image: aiLanding,
     link: "https://github.com/brylcoderr/AI-Landing-Page",
     preview: "https://pointer-landing-template.vercel.app/",
     status: "Deployed",
   },
   {
     title: "Photography Banner",
-    image: "/photography-banner-cover.png",
+    image: photographyBanner,
     link: "https://github.com/brylcoderr/photography-banner",
     preview: "https://photography-banner.vercel.app/",
     status: "Deployed",
   },
   {
     title: "Katachi Studio",
-    image: "/katachi-studio-cover.png",
+    image: katachiStudio,
     link: "https://github.com/brylcoderr/katachi-studio",
     preview: "https://katachi-studio-bice.vercel.app/",
     status: "Deployed",
@@ -65,9 +72,13 @@ const projects: Project[] = [
               class="block"
             >
               <div class="rounded-2xl overflow-hidden shadow-lg hover:shadow-xl transition-shadow duration-300 mb-4">
-                <img
+                <Image
                   src={project.image}
                   alt={project.title}
+                  width={800}
+                  height={450}
+                  format="webp"
+                  quality="mid"
                   class="w-full h-48 md:h-72 object-cover group-hover:scale-105 transition-transform duration-300"
                 />
               </div>
@@ -82,7 +93,7 @@ const projects: Project[] = [
                   <a
                     target="_blank"
                     href={project.link}
-                    aria-label="GitHub"
+                    aria-label={`View ${project.title} source code on GitHub`}
                     class="size-14 flex justify-center items-center text-[var(--white-icon)] hover:text-white transition duration-300 ease-in-out border border-1 border-[var(--white-icon-tr)] p-3 rounded-xl bg-[#1414149c] hover:bg-[var(--white-icon-tr)]"
                   >
                     <svg
@@ -91,13 +102,13 @@ const projects: Project[] = [
                       fill="currentColor"
                       class="size-7"
                     >
-                      <path d="M24 12L18.3431 17.6569L16.9289 16.2426L21.1716 12L16.9289 7.75736L18.3431 6.34315L24 12ZM2.82843 12L7.07107 16.2426L5.65685 17.6569L0 12L5.65685 6.34315L7.07107 7.75736L2.82843 12ZM9.78845 21H7.66009L14.2116 3H16.3399L9.78845 21Z" />
+                      <path d="M24 12L18.3431 17.6569L16.9289 16.2426L21.1716 12L16.9289 7.75736L18.3331 6.34315L24 12ZM2.82843 12L7.07107 16.2426L5.65685 17.6569L0 12L5.65685 6.34315L7.07107 7.75736L2.82843 12ZM9.78845 21H7.66009L14.2116 3H16.3399L9.78845 21Z" />
                     </svg>
                   </a>
                   <a
                     target="_blank"
                     href={project.preview}
-                    aria-label="Preview"
+                    aria-label={`View ${project.title} live preview`}
                     class="size-14 flex justify-center items-center text-[var(--white-icon)] hover:text-white transition duration-300 ease-in-out border border-1 border-[var(--white-icon-tr)] p-3 rounded-xl bg-[#1414149c] hover:bg-[var(--white-icon-tr)]"
                   >
                     <svg

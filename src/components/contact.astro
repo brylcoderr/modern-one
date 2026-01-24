@@ -22,21 +22,27 @@
           method="POST"
           class="flex flex-col gap-4"
         >
+          <label for="name" class="sr-only">Name</label>
           <input
             type="text"
+            id="name"
             name="from_name"
             placeholder="Name"
             required
             class="px-4 py-2 bg-[#1414149c] text-[var(--white)] border border-[var(--white-icon-tr)] rounded-lg focus:outline-none focus:ring-2 focus:ring-[var(--sec)]"
           />
+          <label for="email" class="sr-only">Email</label>
           <input
             type="email"
+            id="email"
             name="reply_to"
             placeholder="Email"
             required
             class="px-4 py-2 bg-[#1414149c] text-[var(--white)] border border-[var(--white-icon-tr)] rounded-lg focus:outline-none focus:ring-2 focus:ring-[var(--sec)]"
           />
+          <label for="message" class="sr-only">Message</label>
           <textarea
+            id="message"
             name="message"
             placeholder="Message"
             rows="6"

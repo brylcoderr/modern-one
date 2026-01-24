@@ -27,7 +27,10 @@ const technologies = [
   >
   </div>
 
-  <div class="flex animate-scroll hover:animate-paused gap-12 md:gap-20 w-max">
+  <div 
+    aria-hidden="true"
+    class="flex animate-scroll hover:animate-paused gap-12 md:gap-20 w-max"
+  >
     {
       [...technologies, ...technologies, ...technologies].map((tech) => (
         <div class="flex items-center gap-2 group transition-all duration-300">
